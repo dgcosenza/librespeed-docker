@@ -1,0 +1,21 @@
+services:
+  librespeed:
+    image: dgcosenza/librespeed:latest
+    container_name: librespeed
+    restart: unless-stopped
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:noexec,nosuid,size=16m
+    volumes:
+      - librespeed_data:/data
+    ports:
+      - "8989:8989"
+    environment:
+      TZ: UTC
+
+volumes:
+  librespeed_data:
