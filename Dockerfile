@@ -29,7 +29,8 @@ RUN set -eux; \
         golang.org/x/text@latest \
         golang.org/x/image@latest \
         github.com/go-chi/chi/v5@latest \
-        go.etcd.io/bbolt@latest; \
+        go.etcd.io/bbolt@latest \
+        github.com/sirupsen/logrus@latest; \
     go mod tidy; \
     CGO_ENABLED=0 GOOS="${TARGETOS}" GOARCH="${TARGETARCH}" \
         go build -trimpath -buildvcs=false -ldflags="-s -w" -o /out/speedtest .; \
