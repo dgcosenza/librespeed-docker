@@ -58,14 +58,14 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 45.7 MB, arm64: 45.5 MB` |
-| Last verified build (UTC) | `2026-12-14` |
-| Published multi-arch digest | `dgcosenza/librespeed@sha256:568f799d2a52cf7b9f8eb97c52854c6bd72601502a8433011a97d06db4890e33` |
-| GHCR mirror | `ghcr.io/dgcosenza/librespeed@sha256:568f799d2a52cf7b9f8eb97c52854c6bd72601502a8433011a97d06db4890e33` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/librespeed@sha256:568f799d2a52cf7b9f8eb97c52854c6bd72601502a8433011a97d06db4890e33` |
+| Last verified build (UTC) | `2026-12-16` |
+| Published multi-arch digest | `dgcosenza/librespeed@sha256:abde475eac7008beb25ec34df8948bb8b0c461d299ede35b7b80eabb4d02a977` |
+| GHCR mirror | `ghcr.io/dgcosenza/librespeed@sha256:abde475eac7008beb25ec34df8948bb8b0c461d299ede35b7b80eabb4d02a977` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/librespeed@sha256:abde475eac7008beb25ec34df8948bb8b0c461d299ede35b7b80eabb4d02a977` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (13 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (14 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-12064`, `CVE-2026-16742`, `CVE-2026-54369`, `CVE-2026-76642`, `CVE-2026-78408`, `CVE-2026-78409` (+3 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-12064`, `CVE-2026-16742`, `CVE-2026-54369`, `CVE-2026-76642`, `CVE-2026-78408`, `CVE-2026-78409` (+4 more in CI artifacts).
 <!-- versions:end -->
 
 ---
