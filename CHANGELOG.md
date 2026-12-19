@@ -4,6 +4,15 @@ All notable changes to `dgcosenza/librespeed` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [1.1.6] - 2026-12-19
+
+### Automated Daily Build
+- Verified components: LibreSpeed `1.1.6`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (18 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/librespeed@sha256:75869929e87a9190f3124e7c10801323c48510bcf5be6c9909ea66bffdf916d4` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [1.1.6] - 2026-12-18
 
 ### Automated Daily Build
