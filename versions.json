@@ -20,12 +20,12 @@
     "Base OS": "Debian 13.8 (trixie-slim)"
   },
   "base_image": "debian:trixie-slim",
-  "base_digest": "sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747",
+  "base_digest": "sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979",
   "debian_version": "13.8",
-  "build_date": "2026-12-20",
-  "built_at_utc": "2026-12-20T11:23:21Z",
-  "image_digest": "dgcosenza/librespeed@sha256:23892a71a3603f3a32a06ebe9db5dbf445bb9e108dfd215815d1b3f7e1041589",
-  "ghcr_digest": "ghcr.io/dgcosenza/librespeed@sha256:23892a71a3603f3a32a06ebe9db5dbf445bb9e108dfd215815d1b3f7e1041589",
+  "build_date": "2026-12-21",
+  "built_at_utc": "2026-12-21T20:44:22Z",
+  "image_digest": "dgcosenza/librespeed@sha256:7c9bb1f4de60748aca82b2f6e150e65782ab9bc00e44e5c12a0dbafddd98d4f5",
+  "ghcr_digest": "ghcr.io/dgcosenza/librespeed@sha256:7c9bb1f4de60748aca82b2f6e150e65782ab9bc00e44e5c12a0dbafddd98d4f5",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2025-69720",
