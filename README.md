@@ -56,16 +56,23 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| LibreSpeed | `1.1.6` |
+| LibreSpeed | `1.1.7` |
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 45.7 MB, arm64: 45.5 MB` |
-| Last verified build (UTC) | `2026-12-28` |
-| Published multi-arch digest | `dgcosenza/librespeed@sha256:8c05b1b149a6d075784fc423ec6562e1c99788d3c33d726f149f1f8013e83970` |
-| GHCR mirror | `ghcr.io/dgcosenza/librespeed@sha256:8c05b1b149a6d075784fc423ec6562e1c99788d3c33d726f149f1f8013e83970` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/librespeed@sha256:8c05b1b149a6d075784fc423ec6562e1c99788d3c33d726f149f1f8013e83970` |
+| Last verified build (UTC) | `2026-12-29` |
+| Published multi-arch digest | `dgcosenza/librespeed@sha256:d25a5a55c5c4760e8cd518f9669680c4f5982f2ac58d3d7d19bcec0adbae7873` |
+| GHCR mirror | `ghcr.io/dgcosenza/librespeed@sha256:d25a5a55c5c4760e8cd518f9669680c4f5982f2ac58d3d7d19bcec0adbae7873` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/librespeed@sha256:d25a5a55c5c4760e8cd518f9669680c4f5982f2ac58d3d7d19bcec0adbae7873` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (21 upstream-unfixed) |
+
+**Recent upstream changes:**
+- 56ca7c49d428363640ed9a7e015e087f50f6ecb9 Explicit assets and server config example for docker image (#90)
+- c1016b442311f0b2db459e97524dfcadcee5c7eb Minor fixes for stability test page (#91)
+- 59cff12d1b95b3f80acd8a42b0156aa4fde440de chore: upgrade deps to fix dependabot vulnerabilities (#84)
+- 84e771dc7775d55428ba6859b56bd2af69cc2642 ci: release from GitHub Actions on a manual trigger
+- f6dc876f1896e92f481616e6338200ffee0626a6 docs: document MySQL tcp() DSN format (#12) (#86)
 
 Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-12064`, `CVE-2026-137717`, `CVE-2026-144713`, `CVE-2026-144715`, `CVE-2026-146838` (+11 more in CI artifacts).
 <!-- versions:end -->
