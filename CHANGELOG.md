@@ -9,15 +9,9 @@ Maintained by **Daniel G. Cosenza from FNX Labs**.
 ### Automated Daily Build
 - Verified components: LibreSpeed `1.1.7`, Base OS `Debian 13.8 (trixie-slim)`.
 - Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
-- Upstream changes:
-  - 56ca7c49d428363640ed9a7e015e087f50f6ecb9 Explicit assets and server config example for docker image (#90)
-  - c1016b442311f0b2db459e97524dfcadcee5c7eb Minor fixes for stability test page (#91)
-  - 59cff12d1b95b3f80acd8a42b0156aa4fde440de chore: upgrade deps to fix dependabot vulnerabilities (#84)
-  - 84e771dc7775d55428ba6859b56bd2af69cc2642 ci: release from GitHub Actions on a manual trigger
-  - f6dc876f1896e92f481616e6338200ffee0626a6 docs: document MySQL tcp() DSN format (#12) (#86)
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
 - Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (21 upstream-unfixed).
-- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/librespeed@sha256:d25a5a55c5c4760e8cd518f9669680c4f5982f2ac58d3d7d19bcec0adbae7873` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
-
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/librespeed@sha256:2ada3a13e141b5d3875844c857346bfba306cc726e21248a9a9a04493cd1aa57` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
 ## [1.1.6] - 2026-12-28
 
 ### Automated Daily Build
