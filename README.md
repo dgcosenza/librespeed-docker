@@ -60,14 +60,14 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 45.7 MB, arm64: 45.5 MB` |
-| Last verified build (UTC) | `2026-12-30` |
-| Published multi-arch digest | `dgcosenza/librespeed@sha256:d9e3ab2944bad060cb0af54398f11696bb212029cf3b19b2f134ad3bfe5dd1b3` |
-| GHCR mirror | `ghcr.io/dgcosenza/librespeed@sha256:d9e3ab2944bad060cb0af54398f11696bb212029cf3b19b2f134ad3bfe5dd1b3` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/librespeed@sha256:d9e3ab2944bad060cb0af54398f11696bb212029cf3b19b2f134ad3bfe5dd1b3` |
+| Last verified build (UTC) | `2026-12-31` |
+| Published multi-arch digest | `dgcosenza/librespeed@sha256:c06aa6b0c96bd1a9f70037a8e8d5e191027d4e93fe5bd53452df1936373d5760` |
+| GHCR mirror | `ghcr.io/dgcosenza/librespeed@sha256:c06aa6b0c96bd1a9f70037a8e8d5e191027d4e93fe5bd53452df1936373d5760` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/librespeed@sha256:c06aa6b0c96bd1a9f70037a8e8d5e191027d4e93fe5bd53452df1936373d5760` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (21 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (22 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-12064`, `CVE-2026-137717`, `CVE-2026-144713`, `CVE-2026-144715`, `CVE-2026-146838` (+11 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-12064`, `CVE-2026-137717`, `CVE-2026-144713`, `CVE-2026-144715`, `CVE-2026-146838` (+12 more in CI artifacts).
 <!-- versions:end -->
 
 ---
