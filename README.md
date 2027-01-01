@@ -60,10 +60,10 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 45.7 MB, arm64: 45.5 MB` |
-| Last verified build (UTC) | `2026-12-31` |
-| Published multi-arch digest | `dgcosenza/librespeed@sha256:c06aa6b0c96bd1a9f70037a8e8d5e191027d4e93fe5bd53452df1936373d5760` |
-| GHCR mirror | `ghcr.io/dgcosenza/librespeed@sha256:c06aa6b0c96bd1a9f70037a8e8d5e191027d4e93fe5bd53452df1936373d5760` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/librespeed@sha256:c06aa6b0c96bd1a9f70037a8e8d5e191027d4e93fe5bd53452df1936373d5760` |
+| Last verified build (UTC) | `2027-01-01` |
+| Published multi-arch digest | `dgcosenza/librespeed@sha256:3798c4fd2d91a17faa6901fd4e1d206ab18452d51b6dbc3905e5ded7dd60f7a0` |
+| GHCR mirror | `ghcr.io/dgcosenza/librespeed@sha256:3798c4fd2d91a17faa6901fd4e1d206ab18452d51b6dbc3905e5ded7dd60f7a0` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/librespeed@sha256:3798c4fd2d91a17faa6901fd4e1d206ab18452d51b6dbc3905e5ded7dd60f7a0` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (22 upstream-unfixed) |
 
